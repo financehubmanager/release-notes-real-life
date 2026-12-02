@@ -1,0 +1,367 @@
+{
+ "slug": "u-mgwals-release-notes-from-real-life-d5b2f040",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "verdict": "WORTH SUBMIT",
+ "win_rate": 0.75,
+ "n_calls": 8,
+ "total_tokens": 5648,
+ "duels": [
+  [
+   "OLD",
+   {
+    "x": "NEW",
+    "y": "OLD",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "OLD"
+      ],
+      "winner": "NEW",
+      "margin": 3,
+      "deciding_criterion": 2,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both successfully adopt a software release note format for everyday habits."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "Entry A delivers an immediate, sharply visual punchline about screen addiction, whereas Entry B's drowning plant is more of a straightforward grim realization."
+       },
+       {
+        "criterion": 3,
+        "winner": "tie",
+        "note": "Both use specific, concrete elements like dinner tables and day counts."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "Entry A places the funniest phrase cleanly at the very end without over-explaining."
+       },
+       {
+        "criterion": 5,
+        "winner": "tie",
+        "note": "Both maintain a flat, factual tone suited to a changelog."
+       }
+      ],
+      "reason": "Entry A wins because its twist is much sharper and instantly lands on a genuine modern behavioral quirk, fitting the release note format perfectly.",
+      "tokens": 700
+     },
+     {
+      "order": [
+       "OLD",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 4,
+      "deciding_criterion": 2,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both successfully use the changelog format for a daily habit/bug."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "Entry B has a sharp, immediate twist, whereas A is more of a dark punchline."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "Both use specific numbers, but B's scenario is uniquely tied to modern dinner table habits."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B places the funniest phrase ('I passed the phone') at the absolute end with great economy."
+       },
+       {
+        "criterion": 5,
+        "winner": "tie",
+        "note": "Both maintain a flat, factual release-note tone."
+       }
+      ],
+      "reason": "Entry B wins because its twist is sharper, immediately understood on a single read, and lands its final punchline more effectively than Entry A.",
+      "tokens": 700
+     }
+    ],
+    "avg_margin": 3.5,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 1400
+   }
+  ],
+  [
+   "REF-MondayCommit-v3-final",
+   {
+    "x": "NEW",
+    "y": "REF-MondayCommit-v3-final",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-MondayCommit-v3-final"
+      ],
+      "winner": "REF-MondayCommit-v3-final",
+      "margin": 4,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "Entry B uses authentic changelog format ('fix: prod down') far more convincingly than A."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "The realization that the attacker was oneself is an instant, highly relatable tech-humor twist."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "Includes a specific timestamp (08:15) and context that grounds the joke."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "Punches on the final reveal ('logged in since Friday')."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "Maintains a completely dry, deadpan release note tone."
+       }
+      ],
+      "reason": "Entry B captures the exact cadence and style of a real production bug fix changelog much better than Entry A, while delivering a stronger and more relatable tech-world punchline.",
+      "tokens": 711
+     },
+     {
+      "order": [
+       "REF-MondayCommit-v3-final",
+       "NEW"
+      ],
+      "winner": "REF-MondayCommit-v3-final",
+      "margin": 3,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "Entry A adopts a strict tech changelog/incident report format for a daily life blunder."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "The twist of locking oneself out is instantly clear and funny."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "Uses specific technical details like database passwords and timestamps."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "Puts the punchline effectively at the very end."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "Sounds entirely like a dry production incident report."
+       }
+      ],
+      "reason": "Entry A better captures the authentic tone of a technical changelog/incident report while delivering a strong, immediate punchline about a daily life mistake.",
+      "tokens": 701
+     }
+    ],
+    "avg_margin": -3.5,
+    "winner": "REF-MondayCommit-v3-final",
+    "n_calls": 2,
+    "total_tokens": 1412
+   }
+  ],
+  [
+   "REF-Excuse-#1-final",
+   {
+    "x": "NEW",
+    "y": "REF-Excuse-#1-final",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-Excuse-#1-final"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "Entry A directly captures a real daily habit and bug (phone distraction at dinner), whereas Entry B is about the bounty itself."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "Entry A delivers an immediate, clever twist, while B is a meta-joke about simulation probabilities."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "Entry A specifically names dinner, phones, and salt."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "Entry A is concise and places the punchline at the very end."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "Entry A uses a version number format typical of release notes."
+       }
+      ],
+      "reason": "Entry A completely fulfills the first criterion by being a genuine one-line changelog about a daily habit and bug, whereas Entry B misses the core theme of daily life habits by making a meta-joke about the bounty itself.",
+      "tokens": 741
+     },
+     {
+      "order": [
+       "REF-Excuse-#1-final",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "Entry B directly mimics a software changelog release note for a daily habit, whereas Entry A is a standard probability joke."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "Entry B delivers an instant, clear visual twist, while Entry A relies on a statistical probability trope."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "Entry B names specific objects and details (phone, dinner, salt) tied to the habit."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "Entry B is concise and places the punchline at the very end."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "Entry B sounds convincingly like a literal, deadpan software changelog."
+       }
+      ],
+      "reason": "Entry B strictly fulfills the first and most important criterion by being structured specifically as a software release note/changelog for a daily habit, whereas Entry A misses this format entirely.",
+      "tokens": 740
+     }
+    ],
+    "avg_margin": 5.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 1481
+   }
+  ],
+  [
+   "REF-Fortune-R2-#11",
+   {
+    "x": "NEW",
+    "y": "REF-Fortune-R2-#11",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-Fortune-R2-#11"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "Entry A reads like an actual changelog/version note, whereas Entry B reads like a motivational quote."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "Entry A delivers a clear, instant comedic twist."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "Entry A names specific objects like the phone and the salt."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "Entry A places the punchline at the very end."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "Entry A maintains a deadpan release note tone while B is overly moralizing."
+       }
+      ],
+      "reason": "Entry A successfully adopts the persona of a software changelog reporting a funny behavioral bug fix, fulfilling the primary criterion, while Entry B reads like a standard motivational self-help statement.",
+      "tokens": 679
+     },
+     {
+      "order": [
+       "REF-Fortune-R2-#11",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "Entry B explicitly uses a software changelog format ('v2.3 \u2014')."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "Entry B has a clear punchy twist."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "Entry B names specific objects like the phone and salt."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "Entry B places the punchline at the end effectively."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "Entry B reads like a dry release note, whereas A sounds like a motivational quote."
+       }
+      ],
+      "reason": "Entry B follows the core changelog format requirement strictly, whereas Entry A reads like a traditional motivational maxim.",
+      "tokens": 676
+     }
+    ],
+    "avg_margin": 5.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 1355
+   }
+  ]
+ ]
+}
