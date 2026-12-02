@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Release Notes From Real Life — make.fun entry.
 
-Writes one brutally honest changelog line (107 characters) to
+Writes one brutally honest changelog line (118 characters) to
 /output/entry.txt. Fully deterministic: no network, no clock, no
 randomness, no environment, no input files. The line is a constant.
 """
@@ -9,8 +9,8 @@ randomness, no environment, no input files. The line is a constant.
 import os
 
 ENTRY = (
-    "v0.9.2 \u2014 Watered the plant on schedule for the first time "
-    "in 214 days. It died anyway. It drowned."
+    "v2.3 \u2014 Put the phone in another room at dinner. Mum texted "
+    "from across the table: 'Pass the salt.' I passed the phone."
 )
 
 
