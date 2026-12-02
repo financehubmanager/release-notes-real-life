@@ -1,0 +1,278 @@
+{
+ "slug": "u-mgwals-release-notes-from-real-life-d5b2f040",
+ "provider": "deepseek",
+ "model": "deepseek/deepseek-v4.1-flash:free",
+ "verdict": "ITERASI LAGI",
+ "win_rate": 0.6666666666666666,
+ "n_calls": 6,
+ "total_tokens": 14281,
+ "duels": [
+  [
+   "OLD",
+   {
+    "x": "NEW",
+    "y": "OLD",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "OLD"
+      ],
+      "winner": "OLD",
+      "margin": 2,
+      "deciding_criterion": 2,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both read as one-line changelog entries about a daily habit or small life bug."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B's cup-size loophole lands immediately; A's overwatering twist is slightly less clean."
+       },
+       {
+        "criterion": 3,
+        "winner": "tie",
+        "note": "Both use concrete habit-specific details: 214 days/plant vs. 2 cups/700 ml."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B is more concise and ends on the hotfix punchline without extra explanation."
+       },
+       {
+        "criterion": 5,
+        "winner": "tie",
+        "note": "Both sound flat and factual like real release notes."
+       }
+      ],
+      "reason": "B wins on criterion 2: the 2-cups/700-ml hotfix is an instant, self-contained twist, while A's overwatering punchline is a bit muddled by the 214-day neglect setup.",
+      "tokens": 3674
+     },
+     {
+      "order": [
+       "OLD",
+       "NEW"
+      ],
+      "winner": "OLD",
+      "margin": 2,
+      "deciding_criterion": 2,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both read as one-line release notes about everyday habits."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A's cup-size hotfix twist lands immediately; B's overwatering irony is slightly more roundabout."
+       },
+       {
+        "criterion": 3,
+        "winner": "tie",
+        "note": "Both use concrete habit-specific details: coffee/cups/ml versus plant/214 days/overwatering."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A is shorter and ends on the punchline; B adds an explanatory cause."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A's version/hotfix phrasing sounds more like a flat release note."
+       }
+      ],
+      "reason": "A wins on the clearer, more immediate twist and tighter punchline placement; B is solid but slightly more explanatory.",
+      "tokens": 2735
+     }
+    ],
+    "avg_margin": -2.0,
+    "winner": "OLD",
+    "n_calls": 2,
+    "total_tokens": 6409
+   }
+  ],
+  [
+   "REF-MondayCommit-v3-final",
+   {
+    "x": "NEW",
+    "y": "REF-MondayCommit-v3-final",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-MondayCommit-v3-final"
+      ],
+      "winner": "NEW",
+      "margin": 3,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is plainly a one-line changelog about a daily habit/small life bug; B is a work production incident, not that."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B's 'attacker was me' twist lands more cleanly, while A's overwatering irony is a bit muddier."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A's 214 days, plant, and overwatering are concrete and tied specifically to the watering habit."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B is more direct and puts its funniest reveal last without explaining it; A's 'Cause' line partly spells out the joke."
+       },
+       {
+        "criterion": 5,
+        "winner": "tie",
+        "note": "Both read flat and factual like real release notes."
+       }
+      ],
+      "reason": "Criterion 1 decides: A is plainly a changelog about a daily habit/small life bug, while B is a production incident. B has some sharper phrasing, but not enough to overcome that first-criterion gap.",
+      "tokens": 2634
+     },
+     {
+      "order": [
+       "REF-MondayCommit-v3-final",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 4,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B is plainly a one-line release note about a daily habit/small life bug; A is a work incident, not daily habit."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B's overwatering twist lands immediately; A's self-lockout twist is clever but needs more parsing."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B uses the concrete 214-day plant-watering detail, making the joke specific to that habit."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B is shorter and puts the punchline last with 'Cause: overwatering.'"
+       },
+       {
+        "criterion": 5,
+        "winner": "tie",
+        "note": "Both keep a flat, factual release-note tone without motivational language."
+       }
+      ],
+      "reason": "B wins first on the primary criterion: it is clearly a one-line release note about a daily habit/small life bug, while A is a production incident. B also lands its twist more cleanly and specifically.",
+      "tokens": 2283
+     }
+    ],
+    "avg_margin": 3.5,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 4917
+   }
+  ],
+  [
+   "REF-Thankful-#1",
+   {
+    "x": "NEW",
+    "y": "REF-Thankful-#1",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-Thankful-#1"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is plainly a one-line changelog/release note about a daily-life bug, while B is a narrative."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A's overwatering twist lands immediately; B is moving but not a clear joke/twist."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A uses the concrete number 214 days and the specific plant/overwatering habit."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A is terse, puts the punchline last, and never explains it."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A sounds flat and factual like a real release note; B does not."
+       }
+      ],
+      "reason": "Criterion 1 is decisive: A is actually formatted and readable as a one-line changelog about a small life bug, while B is not a changelog at all. A also wins the later criteria through its concrete, concise, flatly delivered twist.",
+      "tokens": 1313
+     },
+     {
+      "order": [
+       "REF-Thankful-#1",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B is a one-line changelog about a daily habit; A is a narrative, not a release note."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B's overwatering twist lands immediately; A has no changelog-style joke."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B uses the concrete 214-day number tied to the habit; A's details are narrative rather than changelog-specific."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B is terse and puts the punchline last; A is long and unfolds as a scene."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B reads flat and factual like a real release note; A is literary and emotional."
+       }
+      ],
+      "reason": "B plainly satisfies the core requirement of a one-line changelog/release note about a small life bug, while A is a narrative that does not read as a changelog at all. B also delivers a clear, concrete twist in the required flat release-note voice.",
+      "tokens": 1642
+     }
+    ],
+    "avg_margin": 5.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 2955
+   }
+  ]
+ ]
+}
