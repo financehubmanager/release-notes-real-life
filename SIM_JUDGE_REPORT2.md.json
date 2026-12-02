@@ -1,0 +1,189 @@
+{
+ "slug": "u-mgwals-release-notes-from-real-life-d5b2f040",
+ "provider": "deepseek",
+ "model": "deepseek/deepseek-v4.1-flash:free",
+ "verdict": "WORTH SUBMIT",
+ "win_rate": 1.0,
+ "n_calls": 4,
+ "total_tokens": 10158,
+ "duels": [
+  [
+   "OLD",
+   {
+    "x": "NEW",
+    "y": "OLD",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "OLD"
+      ],
+      "winner": "NEW",
+      "margin": 2,
+      "deciding_criterion": 2,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both read as a one-line release note about a small daily-life habit."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A's 'It drowned' lands as a sharper, immediate twist; B explains the cause instead."
+       },
+       {
+        "criterion": 3,
+        "winner": "tie",
+        "note": "Both use the concrete 214-day detail and plant-specific outcome."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A puts the funniest phrase last and does not explain the joke, while B explains it."
+       },
+       {
+        "criterion": 5,
+        "winner": "tie",
+        "note": "Both sound flat and factual like real release notes."
+       }
+      ],
+      "reason": "A wins on the humor criterion: 'It drowned' is a real twist delivered as the final punchline, while B's 'Cause: overwatering' explains the joke and weakens the payoff.",
+      "tokens": 1982
+     },
+     {
+      "order": [
+       "OLD",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 2,
+      "deciding_criterion": 2,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both read as one-line release notes about a daily habit."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B's 'It drowned' lands as a cleaner twist than A's explanatory cause."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A's 'overwatering' is a more concrete plant-care term than B's metaphor."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B is shorter, ends on the punchline, and does not explain the joke."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A's 'Cause: overwatering' sounds more like a flat release note."
+       }
+      ],
+      "reason": "B wins because its punchline is sharper and more concise, while A explains the joke; A's more factual tone does not outweigh that.",
+      "tokens": 3179
+     }
+    ],
+    "avg_margin": 2.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 5161
+   }
+  ],
+  [
+   "REF-MondayCommit-v3-final",
+   {
+    "x": "NEW",
+    "y": "REF-MondayCommit-v3-final",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-MondayCommit-v3-final"
+      ],
+      "winner": "NEW",
+      "margin": 4,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is plainly a one-line release note about a daily habit, while B is a production incident rather than a daily habit or small life bug."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A's overwatering twist lands immediately; B's self-attacker twist is clear but slightly more convoluted."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A uses the habit-specific concrete number 214 days and the plant object, making the joke fit only that habit."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A is shorter and places the funniest phrase, 'It drowned.', last without explaining the joke."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B reads more like a real flat commit/release note, though A still has a versioned changelog frame."
+       }
+      ],
+      "reason": "A wins the first and most important criterion because it is plainly about a daily habit, while B is about a production incident. A also has the clearer, more habit-specific twist and tighter final punchline.",
+      "tokens": 3039
+     },
+     {
+      "order": [
+       "REF-MondayCommit-v3-final",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 4,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B is plainly a one-line release note about a daily habit/small life bug; A is a work incident, not that."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B's plant-drowning twist lands immediately; A's twist is clever but more convoluted."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B's 214 days and drowning are concrete and specific to plant watering; A's details are ops-specific but not habit-specific."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B is shorter and puts the funniest phrase last; A is longer and explains the setup more."
+       },
+       {
+        "criterion": 5,
+        "winner": "tie",
+        "note": "Both read flat and factual like real release notes."
+       }
+      ],
+      "reason": "B wins because criterion 1 requires a plainly daily-habit/small-life-bug changelog line, and B is exactly that while A is a production incident; B also has the clearer, more specific twist.",
+      "tokens": 1958
+     }
+    ],
+    "avg_margin": 4.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 4997
+   }
+  ]
+ ]
+}
